@@ -1,1 +1,1 @@
-self.importScripts("https://js.appboycdn.com/web-sdk/7.1/service-worker.js");
+self.importScripts("https://js.appboycdn.com/web-sdk/7.2/service-worker.js");

@@ -1,3 +1,15 @@
+## 7.2.0
+
+##### Fixed
+- Fixed an issue where refreshing in-app messages in the middle of a session could display in-app messages with a session start trigger. These messages now wait until the next session starts.
+- Fixed a scenario where the SDK could trigger unnecessary Content Card syncs.
+- Fixed an issue where the SDK could fail to load in a webpack 5 production bundle.
+- Fixed more cases where Web Targeting Banners could be inserted where they would never display or would break the page layout, such as before or after `<html>`, `<body>`, or table rows, or inside `<head>`, `<select>`, or `<svg>`. The SDK skips inserting these Web Targeting Banners, logs an error once, and does not retry the insertion.
+- Fixed an issue where cached banners stayed in local storage after banners were disabled for the workspace. Calling `getAllBanners()` while banners are disabled now clears the cached banners.
+
+##### Added
+- Added support for the optional `catalog_name` property on `ecommerce.product_viewed` events logged through `logEcommerceEvent`. It tells Braze which catalog a back-in-stock or price-drop subscription belongs to; when omitted, the workspace's fallback catalog is used.
+
 ## 7.1.0
 
 ##### Added
